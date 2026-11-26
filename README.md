@@ -7,9 +7,13 @@
 
 A VS Code extension and MCP server for Overleaf. Sign in once, see **all** your Overleaf projects in a VS Code side panel, open and edit them live, compile and read the PDF right next to your source, sync any project to a local folder, and give AI assistants (anything that speaks the Model Context Protocol) the tools to search, read, edit, and compile your papers — one project or many at a time. 🧠
 
-🔗 **Repo:** https://github.com/GhoshSrinjoy/Overleaf-mcp · ⬇️ **Downloads:** [latest release](https://github.com/GhoshSrinjoy/Overleaf-mcp/releases/latest)
-
-<a href="https://glama.ai/mcp/servers/GhoshSrinjoy/overleaf-mcp"><img width="380" height="200" src="https://glama.ai/mcp/servers/GhoshSrinjoy/overleaf-mcp/badge" alt="GhoshSrinjoy/overleaf-mcp MCP server" /></a>
+[![Latest release](https://img.shields.io/github/v/release/GhoshSrinjoy/Overleaf-mcp)](https://github.com/GhoshSrinjoy/Overleaf-mcp/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/GhoshSrinjoy/Overleaf-mcp/total)](https://github.com/GhoshSrinjoy/Overleaf-mcp/releases)
+[![CI](https://github.com/GhoshSrinjoy/Overleaf-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/GhoshSrinjoy/Overleaf-mcp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/GhoshSrinjoy/Overleaf-mcp/blob/main/LICENSE)
+[![VS Code 1.101+](https://img.shields.io/badge/VS%20Code-1.101%2B-007ACC.svg)](#vs-code)
+[![Node.js 20+](https://img.shields.io/badge/node-20%2B-339933.svg)](#ai-assistants-without-vs-code)
+[![GhoshSrinjoy/overleaf-mcp MCP server](https://img.shields.io/badge/Glama-MCP%20server-blueviolet.svg)](https://glama.ai/mcp/servers/GhoshSrinjoy/overleaf-mcp)
 
 ![VS Code with the Overleaf panel, a live Overleaf file and its PDF preview](assets/screenshots/overview.png)
 *Your Overleaf projects in the side panel, a file open live from Overleaf, and its PDF beside it.*
