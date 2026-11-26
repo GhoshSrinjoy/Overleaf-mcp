@@ -7,7 +7,9 @@
 
 A VS Code extension and MCP server for Overleaf. Sign in once, see **all** your Overleaf projects in a VS Code side panel, open and edit them live, compile and read the PDF right next to your source, sync any project to a local folder, and give AI assistants (anything that speaks the Model Context Protocol) the tools to search, read, edit, and compile your papers — one project or many at a time. 🧠
 
-🔗 **Repo:** https://github.com/GhoshSrinjoy/Overleaf-mcp · ⬇️ **Downloads:** [latest release](https://github.com/GhoshSrinjoy/Overleaf-mcp/releases/latest) · 🦙 **Glama:** [server listing](https://glama.ai/mcp/servers/GhoshSrinjoy/overleaf-mcp)
+🔗 **Repo:** https://github.com/GhoshSrinjoy/Overleaf-mcp · ⬇️ **Downloads:** [latest release](https://github.com/GhoshSrinjoy/Overleaf-mcp/releases/latest)
+
+<a href="https://glama.ai/mcp/servers/GhoshSrinjoy/overleaf-mcp"><img width="380" height="200" src="https://glama.ai/mcp/servers/GhoshSrinjoy/overleaf-mcp/badge" alt="GhoshSrinjoy/overleaf-mcp MCP server" /></a>
 
 ![VS Code with the Overleaf panel, a live Overleaf file and its PDF preview](assets/screenshots/overview.png)
 *Your Overleaf projects in the side panel, a file open live from Overleaf, and its PDF beside it.*
