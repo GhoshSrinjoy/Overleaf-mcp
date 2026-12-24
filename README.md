@@ -14,6 +14,7 @@ A VS Code extension and MCP server for Overleaf. Sign in once, see **all** your 
 [![VS Code 1.101+](https://img.shields.io/badge/VS%20Code-1.101%2B-007ACC.svg)](#vs-code)
 [![Node.js 20+](https://img.shields.io/badge/node-20%2B-339933.svg)](#ai-assistants-without-vs-code)
 [![GhoshSrinjoy/overleaf-mcp MCP server](https://img.shields.io/badge/Glama-MCP%20server-blueviolet.svg)](https://glama.ai/mcp/servers/GhoshSrinjoy/overleaf-mcp)
+[![Project page](https://img.shields.io/badge/project%20page-ghoshsrinjoy.github.io-0f766e.svg)](https://ghoshsrinjoy.github.io/projects/overleaf-mcp/)
 
 ![VS Code with the Overleaf panel, a live Overleaf file and its PDF preview](assets/screenshots/overview.png)
 *Your Overleaf projects in the side panel, a file open live from Overleaf, and its PDF beside it.*
@@ -384,3 +385,5 @@ If you use this software in your research, please cite:
 
 ---
 MIT License
+
+More of my work: [projects](https://ghoshsrinjoy.github.io/projects/) and [machine learning playgrounds](https://ghoshsrinjoy.github.io/spaces/) that run in your browser.
